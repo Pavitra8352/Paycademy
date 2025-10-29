@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paycademy | Edit Professor</title>
+    <meta name="description" content="Edit professor details in Paycademy">
+    <meta name="keywords" content="Paycademy, Professors, Edit, Management">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <!-- Favicons -->
+    <link href="assets/img/favicon-black.png" rel="icon">
+    <link href="assets/img/apple-touch-icon-black.png" rel="apple-touch-icon">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="body">
+    <!-- Header -->
+    <header class="navbar navbar-dark bg-primary fixed-top shadow">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center">
+                <button id="sidebarToggle" class="btn btn-outline-light me-2">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="assets/img/logo-black.ico" alt="Paycademy Logo" width="30" class="me-2">
+                    <span>Paycademy</span>
+                </a>
+            </div>
+            <nav>
+                <a href="profile.html" class="d-flex align-items-center text-white text-decoration-none">
+                    <i class="fa-solid fa-user-circle me-2 fs-5"></i>
+                    Pavitra
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <ul class="nav flex-column pt-3">
+            <li class="nav-item"><a class="nav-link" href="index.html"><i
+                        class="fa-solid fa-gauge me-2"></i><span>Dashboard</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="course.html"><i
+                        class="fa-solid fa-book me-2"></i><span>Courses</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="batch.html"><i
+                        class="fa-solid fa-people-group me-2"></i><span>Batches</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="subject.html"><i
+                        class="fa-solid fa-book-open me-2"></i><span>Subjects</span></a></li>
+            <li class="nav-item"><a class="nav-link active" href="professor.html"><i
+                        class="fa-solid fa-user-tie me-2"></i><span>Professors</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="lecture.html"><i
+                        class="fa-solid fa-chalkboard-teacher me-2"></i><span>Lectures</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="report.html"><i
+                        class="fa-solid fa-chart-bar me-2"></i><span>Reports</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="payment.html"><i
+                        class="fa-solid fa-credit-card me-2"></i><span>Payments</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html"><i
+                        class="fa-solid fa-right-from-bracket me-2"></i><span>Logout</span></a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="mb-0"><i class="fa-solid fa-pen me-2"></i>Edit Professor</h4>
+            <a href="professor.html" class="btn btn-secondary">
+                <i class="fa-solid fa-arrow-left me-2"></i> Back to Professors
+            </a>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <form>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" value="Dr. Rajesh Sharma" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Subject</label>
+                            <select class="form-select" required>
+                                <option selected>Mathematics</option>
+                                <option>Physics</option>
+                                <option>Chemistry</option>
+                                <option>Biology</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" value="rajesh@example.com" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" class="form-control" value="+91 9876543210" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Address</label>
+                        <textarea class="form-control" rows="3">123, MG Road, Delhi</textarea>
+                    </div>
+
+                    <div class="d-flex justify-content-end">
+                        <button type="submit" class="btn btn-primary me-2">
+                            <i class="fa-solid fa-save me-1"></i> Save Changes
+                        </button>
+                        <button type="reset" class="btn btn-outline-secondary">
+                            <i class="fa-solid fa-rotate-left me-1"></i> Reset
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 bg-light mt-auto">
+        <p class="mb-0">&copy; <strong>Paycademy</strong>. All Rights Reserved</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
